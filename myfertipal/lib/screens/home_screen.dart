@@ -8,7 +8,7 @@ import '../../widgets/greeting_header.dart';
 import '../../widgets/quick_actions_section.dart';
 import '../../widgets/tip_card.dart';
 import '../../widgets/today_glance_card.dart';
- 
+ ///home screen.dart
 /// The main Home screen of the fertility-tracking app.
 ///
 /// This screen is intentionally kept as a thin composition layer: all
